@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Solar System</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #001f3f, #000000); /* deep space atmosphere */
+      font-family: Arial, sans-serif;
+    }
+    canvas { display: block; }
+    #title {
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff;
+      background: rgba(0,0,0,0.5);
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+    .planet-texture { display: none; }
+  </style>
+</head>
+<body>
+  <div id="title">🌌 Solar System with Moon 🌍</div>
+
+  <!-- Upload your images here -->
+  <img id="sunTex" src="texture/2k_sun.jpg" class="planet-texture">
+  <img id="earthTex" src="texture/2k_earth_normal_map.tif" class="planet-texture">
+  <img id="moonTex" src="texture/2k_moon.jpg" class="planet-texture">
+  <img id="marsTex" src="texture/2k_mars.jpg" class="planet-texture">
+  <img id="jupiterTex" src="texture/2k_jupiter.jpg" class="planet-texture">
+  <img id="saturnTex" src="texture/2k_saturn.jpg" class="planet-texture">
+  <img id="uranusTex" src="texture/2k_uranus.jpg" class="planet-texture">
+  <img id="neptuneTex" src="texture/2k_neptune.jpg" class="planet-texture">
+  <img id="mercuryTex" src="texture/2k_mercury.jpg" class="planet-texture">
+  <img id="venusTex" src="texture/2k_venus_atmosphere.jpg" class="planet-texture">
+
+  <!-- Three.js -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+  <script src="script/aframe.min.js"></script>
+</body>
+</html>
